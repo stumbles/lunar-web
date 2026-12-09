@@ -1144,7 +1144,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/atuin/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/aubio/</loc>
@@ -1260,7 +1260,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/avogadro/</loc>
-    <lastmod>2026-05-09</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/avogadro-molecules/</loc>
@@ -3291,8 +3291,16 @@
     <lastmod>2020-12-13</lastmod>
   </url>
   <url>
+    <loc>https://stumbles.github.io/lunar-web/modules/ExtUtils-Config/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://stumbles.github.io/lunar-web/modules/ExtUtils-Depends/</loc>
     <lastmod>2025-09-28</lastmod>
+  </url>
+  <url>
+    <loc>https://stumbles.github.io/lunar-web/modules/ExtUtils-Helpers/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/ExtUtils-PkgConfig/</loc>
@@ -3896,7 +3904,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/freetds/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/freetype2/</loc>
@@ -4716,7 +4724,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/go/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/go-bootstrap/</loc>
@@ -5344,7 +5352,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/HTTP-Daemon/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/HTTP-Date/</loc>
@@ -5864,7 +5872,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/jenkins/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/jfsutils/</loc>
@@ -5956,7 +5964,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/jxrlib/</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/k3b/</loc>
@@ -9028,7 +9036,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/lrzip/</loc>
-    <lastmod>2026-09-15</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/lrzsz/</loc>
@@ -9104,7 +9112,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/lunar/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/lunar-artwork/</loc>
@@ -9616,7 +9624,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/mkvtoolnix/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/mlt-7/</loc>
@@ -10116,7 +10124,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/Net-SSLeay/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/net-tools/</loc>
@@ -13416,7 +13424,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/re2/</loc>
-    <lastmod>2025-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/re2c/</loc>
@@ -14368,7 +14376,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/sqlite/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/squashfs/</loc>
@@ -14476,7 +14484,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/stress-ng/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/strongswan/</loc>
@@ -15104,7 +15112,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/tmux/</loc>
-    <lastmod>2026-10-11</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/tmux-continuum/</loc>
@@ -17008,7 +17016,7 @@
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/xterm/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://stumbles.github.io/lunar-web/modules/xtrans/</loc>
